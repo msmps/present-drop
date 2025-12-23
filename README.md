@@ -1,5 +1,8 @@
 # Present Drop
 
+> [!WARNING]
+> This codebase was almost entirely written by Opus 4.5. I have barely read the code!
+
 A festive terminal game built with [OpenTUI](https://github.com/sst/opentui). Control Santa's sled to drop presents on snowmen targets!
 
 ## Features
@@ -14,12 +17,12 @@ A festive terminal game built with [OpenTUI](https://github.com/sst/opentui). Co
 
 ## Controls
 
-| Key | Action |
-|-----|--------|
+| Key       | Action                |
+| --------- | --------------------- |
 | `←` / `→` | Move Santa left/right |
-| `Space` | Drop a present |
-| `Q` | Quit |
-| `Ctrl+C` | Quit |
+| `Space`   | Drop a present        |
+| `Q`       | Quit                  |
+| `Ctrl+C`  | Quit                  |
 
 ## Prerequisites
 
@@ -96,20 +99,20 @@ All game parameters can be adjusted in `src/config.ts`:
 
 ```typescript
 // Physics
-PHYSICS.sledSpeed         // Santa's movement speed
-PHYSICS.gravity           // Present fall acceleration
-PHYSICS.groundScrollSpeed // Speed of scrolling ground objects
+PHYSICS.sledSpeed; // Santa's movement speed
+PHYSICS.gravity; // Present fall acceleration
+PHYSICS.groundScrollSpeed; // Speed of scrolling ground objects
 
 // Visuals
-SPRITE_SCALE.santa        // Santa size (% of screen height)
-POOL_SIZES.maxPresents    // Maximum simultaneous presents
-PARTICLES.explosionCount  // Particles per snowman explosion
+SPRITE_SCALE.santa; // Santa size (% of screen height)
+POOL_SIZES.maxPresents; // Maximum simultaneous presents
+PARTICLES.explosionCount; // Particles per snowman explosion
 
 // Gameplay
-SCORING.snowmanHit        // Points per snowman hit
-SCORING.snowmanDestroy    // Bonus points for destroying a snowman
-SPAWNING.snowmanChance    // Probability of snowman vs tree (0-1)
-SNOWMAN.maxHealth         // Hits required to destroy a snowman
+SCORING.snowmanHit; // Points per snowman hit
+SCORING.snowmanDestroy; // Bonus points for destroying a snowman
+SPAWNING.snowmanChance; // Probability of snowman vs tree (0-1)
+SNOWMAN.maxHealth; // Hits required to destroy a snowman
 ```
 
 ## Contributing
