@@ -33,7 +33,14 @@ export class AudioSystem {
 
     try {
       this.musicProcess = spawn({
-        cmd: ["mpv", "--no-video", "--loop", "--really-quiet", MUSIC_PATH],
+        cmd: [
+          "mpv",
+          "--no-video",
+          "--loop",
+          "--really-quiet",
+          "--volume=50",
+          MUSIC_PATH,
+        ],
         stdout: "ignore",
         stderr: "ignore",
       });
